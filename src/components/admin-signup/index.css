@@ -1,0 +1,7 @@
+.admin-signup {
+  gap: 1rem;
+
+  > .form-submit button {
+    justify-content: center;
+  }
+}

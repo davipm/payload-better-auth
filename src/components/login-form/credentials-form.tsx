@@ -126,11 +126,7 @@ export function CredentialsForm() {
               {t('authentication:forgotPasswordQuestion')}
             </Link>
             <button type="submit" style={{ display: 'none' }} tabIndex={-1} />
-            <Submit
-              // onSubmit={onSubmit}
-              label={t('authentication:login')}
-              loadingLabel={t('general:loading')}
-            />
+            <Submit label={t('authentication:login')} loadingLabel={t('general:loading')} />
           </>
         )}
       </Form>

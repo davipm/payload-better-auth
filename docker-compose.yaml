@@ -3,15 +3,15 @@ name: payload-better-auth
 services:
   postgres:
     image: postgres:18
-    container_name: repo-postgres
+    container_name: payload-better-auth-postgres
     environment:
-      POSTGRES_DB: repo
+      POSTGRES_DB: payload-better-auth
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-password}
     ports:
       - "5432:5432"
     volumes:
-      - repo_postgres_data:/var/lib/postgresql
+      - payload_better_auth_postgres_data:/var/lib/postgresql
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U postgres"]
       interval: 10s
@@ -20,4 +20,4 @@ services:
     restart: unless-stopped
 
 volumes:
-  repo_postgres_data:
+  payload_better_auth_postgres_data:

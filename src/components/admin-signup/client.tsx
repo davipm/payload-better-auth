@@ -15,6 +15,7 @@ import {
   type LoginFormProviderProps,
   useLoginForm,
 } from '../login-form/index.js';
+import './index.css';
 
 const baseClass = 'admin-signup';
 const VERIFY_MESSAGE = 'Check your email for a verification link';
